@@ -1,0 +1,3 @@
+DataDirectory c:\Users\achar\Downloads\Cryptography\tor_data
+HiddenServiceDir c:\Users\achar\Downloads\Cryptography\tor_service
+HiddenServicePort 80 127.0.0.1:5174
