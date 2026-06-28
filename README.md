@@ -1,3 +1,5 @@
+Video Demo: https://youtu.be/BBF-jfanZFM
+
 # Identity-Blinded Cryptographic Portal
 
 An open-source, client-side cryptographic tool leveraging **Public Key Infrastructure (PKI)** to solve real-world confidentiality, integrity, and sender anonymity challenges.
